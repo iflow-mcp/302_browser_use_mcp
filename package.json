@@ -1,5 +1,5 @@
 {
-  "name": "@302ai/browser-use-mcp",
+  "name": "@iflow-mcp/302_browser_use_mcp",
   "version": "0.1.2",
   "description": "A Model Context Protocol server",
   "type": "module",
